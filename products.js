@@ -1,0 +1,25 @@
+// Edit prices here (in naira). null shows "Price coming soon" and keeps checkout closed.
+// Checkout uses your Shopify store, so the prices charged are the ones set in Shopify.
+// Change to true only when the prices and stock in Shopify match the prices below.
+const CHECKOUT_OPEN = false;
+// Your WhatsApp number with country code, digits only, e.g. "234" then the number without its first 0.
+// Leave it empty to hide the "Ask on WhatsApp" buttons.
+const WHATSAPP = "2348159843573";
+const STORE = "https://p1fe-c2g3xq-hc.myshopify.com";
+// To add a product, copy a line below. Use photo:"media/your-file.jpg" to show a real photo instead of the drawing.
+const PRODUCTS = [
+  {id:"wifi-router-mini-ups", variant:"70140680405216", name:"Mini UPS for Wi-Fi Router", group:"Gadgets", price:28500,
+   text:"A small backup battery for your router. Check the voltage printed on your router’s adapter so we can match it.", options:["Not sure yet","5V","9V","12V"], ask:"Voltage on your adapter",
+   art:`<path d="M150 116C150 60 250 90 262 20" fill="none" stroke="#0F1839" stroke-width="9"/><rect x="40" y="112" width="220" height="188" fill="#fff"/><path d="M40 112h220v36H40z" fill="#dfe4f2"/><path d="M168 166l-52 70h34l-14 50 54-72h-36z" fill="#0F1839"/><circle cx="228" cy="130" r="7" fill="#E8402A"/>`},
+  {id:"rechargeable-fan", film:"fan", variant:"70140680536288", name:"Rechargeable Fan", group:"Gadgets", price:25000, text:"A cordless breeze for bedrooms, shops and study desks.",
+   art:`<path d="M138 200h24v74h-24z" fill="#0F1839"/><path d="M78 300q0-34 72-34t72 34z" fill="#fff"/><circle cx="150" cy="112" r="104" fill="#fff" stroke="#0F1839" stroke-width="10"/><g fill="#0F1839"><path id="b" d="M150 112C96 96 92 34 142 24c26 22 26 56 8 88z"/><path d="M150 112C96 96 92 34 142 24c26 22 26 56 8 88z" transform="rotate(120 150 112)"/><path d="M150 112C96 96 92 34 142 24c26 22 26 56 8 88z" transform="rotate(240 150 112)"/></g><circle cx="150" cy="112" r="17" fill="#E8402A"/>`},
+  {id:"power-bank-cable-bundle", film:"charge", variant:"70140681027808", name:"Power Bank and Cable Bundle", group:"Gadgets", price:20500, text:"A power bank and charging cable together, ready to use from the box.",
+   art:`<path d="M110 62C110 0 238 10 238 90V252" fill="none" stroke="#fff" stroke-width="12"/><path d="M222 246h32v54h-32z" fill="#0F1839"/><rect x="42" y="56" width="136" height="244" rx="14" fill="#0F1839"/><path d="M42 70q0-14 14-14h34v244H56q-14 0-14-14z" fill="#26345f"/><g fill="#FEDB1F"><circle cx="112" cy="268" r="6"/><circle cx="130" cy="268" r="6"/><circle cx="148" cy="268" r="6"/></g><path d="M134 128l-32 50h22l-8 36 34-52h-23z" fill="#FEDB1F"/>`},
+  {id:"ginseng-ten-treasure-tea", film:"tea", variant:"70141522575584", name:"Ginseng Ten Treasure Tea", group:"Tea", price:30000, text:"A herbal tea with ginseng and nine other plant ingredients. 30 tea bags, 300g.", photo:"media/tea-pouch.webp",
+   art:`<path d="M66 40h168l14 260H52z" fill="#fff"/><path d="M66 40h168l2 34H64z" fill="#0F1839"/><path d="M150 214c-52-10-58-58-46-92 34 8 52 40 46 92zM150 214c52-10 58-58 46-92-34 8-52 40-46 92z" fill="#2f7d4a"/><path d="M96 246h108v14H96z" fill="#E8402A"/>`},
+  {id:"tinted-lip-oil", film:"lips", variant:"70140681584864", name:"Tinted Lip Oil", group:"Beauty", price:5500, text:"A glossy lip oil with a hint of colour. Wear it alone or over your favourite lip liner.",
+   art:`<path d="M112 20h76v110h-76z" fill="#0F1839"/><path d="M112 20h24v110h-24z" fill="#26345f"/><rect x="98" y="130" width="104" height="170" rx="10" fill="#fff"/><rect x="112" y="150" width="76" height="136" rx="6" fill="#E8402A"/><path d="M122 160h14v116h-14z" fill="#f58a78"/>`},
+  {id:"magnetic-car-phone-mount", film:"drive", variant:"70140681552096", name:"Magnetic Car Phone Mount", group:"Car", price:7500, text:"Hold your phone where you can see the map, and keep your hands on the wheel.",
+   art:`<path d="M136 210h28v64h-28z" fill="#26345f"/><path d="M86 300q0-34 64-34t64 34z" fill="#0F1839"/><g transform="rotate(-7 150 120)"><rect x="82" y="8" width="136" height="222" rx="16" fill="#0F1839"/><rect x="92" y="20" width="116" height="198" rx="6" fill="#fff"/><path d="M120 218V150l54-40V20" fill="none" stroke="#FEDB1F" stroke-width="17"/><circle cx="174" cy="74" r="13" fill="#E8402A"/></g>`},
+];
+const CREDITS = [["Kindel Media","https://www.pexels.com/video/a-woman-holding-little-paper-bags-6994909/"],["Mikhail Nilov","https://www.pexels.com/video/a-woman-sitting-on-the-sofa-and-opening-a-box-6898052/"],["Jakub Bukowski","https://www.pexels.com/video/connecting-smartphone-to-charger-at-night-35999376/"],["ArtHouse Studio","https://www.pexels.com/video/silhouette-of-a-fan-4730915/"],["Ivan S","https://www.pexels.com/video/a-person-pouring-tea-in-the-cup-8507753/"],["cottonbro studio","https://www.pexels.com/video/a-makeup-artist-applying-lipstick-on-a-female-model-6660745/"],["Ryan Lansdown","https://www.pexels.com/video/car-dashboard-with-phone-mounted-gps-navigation-36864261/"]];
